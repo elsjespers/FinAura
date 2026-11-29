@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>FinAura · Privacy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root { --bg: #FAF5F7; --surface: #FFFFFF; --ink: #3A2733; --muted: #7F6A76; --line: #F0E2E8; --rose: #B65F7B; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1A1318; --surface: #241B21; --ink: #F4E9EF; --muted: #BBA6B3; --line: #3A2C35; --rose: #E79DB4; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 24px; }
+h1 { font-family: Georgia, serif; font-weight: 400; font-size: 32px; margin: 0 0 4px; }
+h1 em { color: var(--rose); }
+h2 { font-size: 18px; margin: 28px 0 6px; }
+.muted { color: var(--muted); font-size: 14px; }
+a { color: var(--rose); }
+code { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Fin<em>Aura</em> · privacy</h1>
+    <p class="muted">Laatst bijgewerkt op 27 november 2026</p>
+
+    <p>FinAura is een kleine, gratis app om je eigen geld bij te houden: uitgaven en inkomsten, budgetten, vaste kosten, vermogen, kosten voor je kinderen en wat je deelt met je partner. Hij is gemaakt door een particulier, voor vrienden en collega's. Er zit geen bedrijf, reclame of verdienmodel achter.</p>
+
+    <h2>Welke gegevens</h2>
+    <p>Alleen wat je zelf ingeeft of zelf importeert: bedragen, data, omschrijvingen, categorieën, budgetten, je rekeningen en hun saldo, de voornamen van je kinderen en je partner als je die invult, en (als je dat gebruikt) foto's van kassatickets. Bankbestanden die je importeert worden alleen op je toestel gelezen; FinAura bewaart enkel de verrichtingen die je kiest.</p>
+
+    <h2>Waar staan ze</h2>
+    <ul>
+      <li><b>Op je eigen toestel</b>, in de opslag van je browser. Ze worden niet naar een server van FinAura gestuurd; zo'n server bestaat niet.</li>
+      <li><b>In je eigen Google Drive</b>, alleen als je je zelf aanmeldt met Google (Budget → Op al je toestellen). FinAura bewaart dan één bestand, <code>finaura.json</code>, in een verborgen app-map van je Drive. Foto's van kassatickets komen in een gewone map <b>FinAura kassatickets</b> in je Drive. Niemand anders, ook de maker van de app niet, kan daarbij.</li>
+    </ul>
+
+    <h2>Toegang tot je Google-account</h2>
+    <p>Als je je aanmeldt, vraagt FinAura bij Google alleen deze toegang:</p>
+    <ul>
+      <li><code>drive.appdata</code>: om zijn eigen verborgen map in je Drive te lezen en te schrijven.</li>
+      <li><code>drive.file</code>: om de map met kassatickets te maken en er foto's in te zetten, en om een ticket even om te zetten naar tekst (dat tijdelijke document wordt meteen weer verwijderd). FinAura kan alleen bestanden zien die hij zelf maakte; je andere bestanden niet.</li>
+      <li><code>userinfo.email</code>: om te tonen met welk Google-account je verbonden bent.</li>
+    </ul>
+    <p>Deze gegevens worden alleen gebruikt om je gegevens tussen je eigen toestellen te synchroniseren en om kassatickets te lezen en te bewaren. Ze worden niet verkocht, niet gedeeld met anderen en niet gebruikt voor reclame of om modellen te trainen. Het gebruik en de overdracht van gegevens die FinAura via Google API's ontvangt, volgen de <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, inclusief de vereisten voor beperkt gebruik (Limited Use).</p>
+
+    <h2>Andere diensten</h2>
+    <ul>
+      <li>De app wordt aangeboden via <b>GitHub Pages</b>, en de lettertypes komen van <b>Google Fonts</b>. Voor het lezen van pdf-bestanden van je bank laadt FinAura het programma pdf.js van <b>cdnjs</b>. Zoals bij elke website zien die diensten technische gegevens zoals je IP-adres; je bankbestand zelf gaat er niet naartoe.</li>
+      <li>Voor het aanmelden, synchroniseren en kassatickets praat je browser rechtstreeks met <b>Google</b>.</li>
+    </ul>
+    <p>FinAura gebruikt geen cookies voor tracking en geen analysetools.</p>
+
+    <h2>Je gegevens wissen</h2>
+    <ul>
+      <li><b>Op je toestel</b>: verwijder de app, of wis de sitegegevens van deze website in je browser.</li>
+      <li><b>In je Google Drive</b>: kies in FinAura <b>Loskoppelen</b>. Open daarna Google Drive → Instellingen → <b>Apps beheren</b> → FinAura → Opties → <b>Verborgen app-gegevens verwijderen</b>. Verwijder ook de map <b>FinAura kassatickets</b> als je die niet meer nodig hebt.</li>
+      <li><b>Toegang intrekken</b>: via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>Vragen</h2>
+    <p>Heb je een vraag over FinAura of over deze verklaring? Stel ze aan de persoon die je de app bezorgde.</p>
+
+    <p class="muted"><a href="./">← Terug naar FinAura</a></p>
+  </div>
+</main>
+</body>
+</html>
