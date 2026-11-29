@@ -138,7 +138,7 @@ main { padding-block: 24px 120px; }
 .ring b { display: block; font-family: var(--f-display); font-weight: 400; font-size: 28px; }
 .ring small { color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
 .hero-body { position: relative; z-index: 1; min-width: 0; }
-.hero-value { font-family: var(--f-display); font-size: clamp(34px, 5vw, 48px); font-weight: 300; line-height: 1.05; margin: 4px 0 6px; letter-spacing: -.01em; }
+.hero-value { font-family: var(--f-display); font-size: clamp(34px, 5vw, 48px); font-weight: 300; line-height: 1.05; margin: 4px 0 6px; letter-spacing: -.01em; white-space: nowrap; }
 .hero-note { color: var(--muted); margin: 0; font-size: 14px; }
 .kpi .kpi-value { font-family: var(--f-display); font-size: 30px; font-weight: 300; margin: 6px 0 4px; line-height: 1.1; }
 .kpi .delta { font-size: 13px; color: var(--muted); }
@@ -1292,7 +1292,7 @@ body { padding-left: 236px; }
     viewEl.innerHTML = `<div class="grid">
       <article class="card hero span-5 order-1">
         <div class="ring" style="--p:${Math.round(rate * 100)}" aria-label="Spaarquote ${pct(rate)}"><div><b class="num">${pct(rate)}</b><small>gespaard</small></div></div>
-        <div class="hero-body"><div class="eyebrow">Overschot ${esc(monthName(ym))}</div><div class="hero-value num">${s.net < 0 ? "− " : ""}${eur(Math.abs(s.net))}</div><p class="hero-note">${heroNote}</p></div>
+        <div class="hero-body"><div class="eyebrow">Overschot ${esc(monthName(ym))}</div><div class="hero-value num">${s.net < 0 ? "−" : ""}${eur(Math.abs(s.net))}</div><p class="hero-note">${heroNote}</p></div>
       </article>
       <article class="card kpi span-4 span-kpi order-2">
         <div class="eyebrow"><span class="dot in"></span>Inkomsten</div><div class="kpi-value num">${eur(s.inc)}</div>${diff(s.inc, p.inc)}${expectedInc > 0 ? `<div class="delta">verwacht ${eur0(expectedInc)} per maand</div>` : ""}
@@ -3328,7 +3328,7 @@ body { padding-left: 236px; }
   }
 
   /* ---------- Google Sheet storage ---------- */
-  const APP_VERSION = "2.20 (ook als app)";
+  const APP_VERSION = "2.21";
   // A small document store on top of google.script.run, shaped like the store the rest of the app uses.
   const hasGas = () => !!(window.google && google.script && google.script.run);
   function gs(fn, ...args) {
